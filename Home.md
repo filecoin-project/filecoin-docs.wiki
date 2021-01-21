@@ -152,7 +152,8 @@ Also keep a look out for upcoming Hackathons. Previous ones involving Filecoin i
 #### Dashboards and Reputation Systems
 - [SpaceGap](https://spacegap.github.io/)
   - shows storage proof deadlines and sector details for the top 50 miners
-- [Codefi Miner Reputation System](https://www.storage.codefi.network/) - best miners, their asking price, deals they’ve completed
+- [Codefi Miner Reputation System](https://www.storage.codefi.network/) - miner info, asking price, deals they’ve completed
+- [FIL Swan](https://www.filswan.com/) - miner info, prices, offline deal acceptance
 
 #### Miner Tools
 - [Filgas.io](https://fgas.io/) - real-time Filecoin mining gas queries
