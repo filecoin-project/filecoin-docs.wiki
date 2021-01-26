@@ -112,7 +112,8 @@ Tools and resources to check status & details for the network & chain.
 ## 3. APIs & Developer Tools
 
 #### API Clients
-- [filecoin.js](https://github.com/filecoin-shipyard/filecoin.js) - actively developed higher-level JS library for Lotus JSON RPC API with many convenience features
+- [filecoin.js](https://github.com/filecoin-shipyard/filecoin.js) - active higher-level JS library for Lotus JSON RPC API with many convenience features
+- [lotus-json-rpc-provider](https://www.npmjs.com/package/@coinsummer/lotus-jsonrpc-provider) - wrapped the Lotus API in TypeScript
 - [js-lotus-client](https://github.com/filecoin-shipyard/js-lotus-client) - lower-level JS library fo Lotus JSON RPC API
 - [lotus JSON RPC Postman sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - shows wallet calls only
 - [filecoin-ruby](https://github.com/subvisual/filecoin-ruby) - interface to lotus Filecoin in Ruby
