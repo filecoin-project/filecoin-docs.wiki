@@ -118,6 +118,10 @@ Tools and resources to check status & details for the network & chain.
 - [lotus JSON RPC Postman sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - shows wallet calls only
 - [filecoin-ruby](https://github.com/subvisual/filecoin-ruby) - interface to lotus Filecoin in Ruby
 
+#### Wallet-related
+- [filecoin-signing-tools](https://github.com/filecoin-project/filecoin-docs/wiki#remote-signing-tools) - has an npm version for use in browsers, see below
+- [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) - a good JS example of using `filecoin-signing-tools` and Ledger integration
+
 #### Additional Tools
 - [**Powergate**](https://docs.textile.io/powergate/) - leverages IPFS alongside Filecoin for hot storage and retrieval + storage deal helpers deals and more - **_recommended_**
 
