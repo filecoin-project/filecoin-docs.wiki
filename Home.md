@@ -163,7 +163,7 @@ Also keep a look out for upcoming Hackathons. Previous ones involving Filecoin i
 #### Miner Tools
 - [Filgas.io](https://fgas.io/) - real-time Filecoin mining gas queries
 - [Mining Benchmarks](https://filecoin-benchmarks.on.fleek.co/)
-- [Lotus Farcaster](https://github.com/s0nik42/lotus-farcaster) - Prometheus, Grafana and Python monitoring dashboard
+- [Lotus Farcaster](https://github.com/s0nik42/lotus-farcaster) - _**recommended**_ Prometheus, Grafana and Python monitoring dashboard
 - [Hactar](https://www.hactar.app/) - analytics for your Filecoin miner node
 
 #### Storage Client / Miner Programs
