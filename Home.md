@@ -27,10 +27,7 @@ Node Implementations
      - [Forest](https://github.com/ChainSafe/forest) - Rust
      - [Venus](https://github.com/filecoin-project/venus) (formerly go-filecoin)
 
-#### Testnet
-  - See [**Join the Network** in Filecoin Docs](https://docs.filecoin.io/build/onboard-testnet/#join-the-testnet) for more info
-
-#### Shared Devnets
+#### Devnets & Testnets
   - [**network.filecoin.io**](https://network.filecoin.io)
       - list of all current Filecoin networks including devnets optimized for testing
       - **Calibration** is the largest testnet
