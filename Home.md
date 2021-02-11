@@ -59,20 +59,19 @@ Node Implementations
 
 Tools and resources to check status & details for the network & chain.
 
-#### Network Stats
-- [Network Stats Dashboard](https://stats.testnet.filecoin.io/) - uses Grafana + InfluxDB
-
 #### Block Explorers
 
 - [Filfox](https://filfox.io/)
 - [Filscan.io](https://filscan.io)
 - [Filscout.io](https://filscout.io)
-- [Filplorer](https://filplorer.com/)
 - [1475 Explorer](https://1475ipfs.com/#/blockBrowser)
 
---
+#### Network Stats
+- [Network Stats Dashboard](https://stats.testnet.filecoin.io/) - uses Grafana + InfluxDB
 
-- [Calibration Testnet Filscan](https://calibration.filscan.io/)
+#### Testnet Explorer
+
+- [Calibration Testnet Filscan](https://calibration.filscan.io/) - currently Calibration is disabled
 
 #### Chain Data & Monitoring
 
