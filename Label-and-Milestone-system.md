@@ -29,4 +29,3 @@ Label list: https://github.com/filecoin-project/filecoin-docs/labels
 - New issue opened, gets `need/triage` label automatically 
 - Reply in comments during triage, also adjust title if needed. Ideally this should happen within 48 business hours.
 - Make a "tasks" comment outlining the exit conditions, or the tasks that need to be documented - basically the net TODO of the issue. e.g. https://github.com/filecoin-project/filecoin-docs/issues/701#issuecomment-784377601
-- 
