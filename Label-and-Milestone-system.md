@@ -29,3 +29,36 @@ Label list: https://github.com/filecoin-project/filecoin-docs/labels
 - New issue opened, gets `need/triage` label automatically 
 - Reply in comments during triage, also adjust title if needed. Ideally this should happen within 48 business hours.
 - Make a "tasks" comment outlining the exit conditions, or the tasks that need to be documented - basically the net TODO of the issue. e.g. https://github.com/filecoin-project/filecoin-docs/issues/701#issuecomment-784377601
+
+# Semantic pull request titles for documentation
+
+Using these rules when creating a pull request title _won't_ make you a better person, but it might improve your projects repository.
+
+## Types
+
+These are the available types:
+
+| Type | Description | Example |
+| ---- | ----------- | ------- |
+| `feat` | Adds a **new** section or page. New paragraphs to existing documentation is not a feature. | `feat/desktop-install` |
+| `add` | Adds a **new** paragraph, sentence, or image to existing documentation. | `add/desktop-install-screenshots` |
+| `remove` | Removes **existing** paragraphs, sentences, or images from existing documentation | `remove/browser-disclaimer` |
+| `fix` | Fixes an **existing** typo, spelling, grammar, or formatting mistake. | `feat/desktop-broken-repo-link` |
+| `refactor` | Completely changes an **existing** section or page, while keeping the origial narrative/purpose. Refactors are changes to documentation that do not result from a platform/package/software release. | `refactor/simplifies-dht-explanation` |
+| `update` | Changes to **existing** documentation as a result of platform/package/software releases. Updates to documentation as a direct result of updates to platforms/packages/software releases. | `update/install-section-go-ipfs-0-7` |
+| `chore` | Updates automation, CircleCI tasks, linting rules, etc. Chores do not fix documentation. | `chore/redirects-for-concepts-section` |
+
+## Example
+
+```
+feat/ipfs-desktop-install
+^--^  ^------------^
+|     |
+|     +-> Summary in present tense.
+|
++-------> Type: chore, docs, feat, fix, refactor, style, or test.
+```
+
+## Forked from
+
+This document was created as a fork from [joshbuchea's](https://gist.github.com/joshbuchea) [`semantic-commit-messages.md`](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716).
