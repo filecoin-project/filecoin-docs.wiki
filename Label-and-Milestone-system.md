@@ -30,11 +30,11 @@ Label list: https://github.com/filecoin-project/filecoin-docs/labels
 - Reply in comments during triage, also adjust title if needed. Ideally this should happen within 48 business hours.
 - Make a "tasks" comment outlining the exit conditions, or the tasks that need to be documented - basically the net TODO of the issue. e.g. https://github.com/filecoin-project/filecoin-docs/issues/701#issuecomment-784377601
 
-# Semantic pull request titles for documentation
+## Semantic pull request titles for documentation
 
 Using these rules when creating a pull request title _won't_ make you a better person, but it might improve your projects repository.
 
-## Types
+### Types
 
 These are the available types:
 
@@ -48,7 +48,7 @@ These are the available types:
 | `update` | Changes to **existing** documentation as a result of platform/package/software releases. Updates to documentation as a direct result of updates to platforms/packages/software releases. | `update/install-section-go-ipfs-0-7` |
 | `chore` | Updates automation, CircleCI tasks, linting rules, etc. Chores do not fix documentation. | `chore/redirects-for-concepts-section` |
 
-## Example
+### Example
 
 ```
 feat/ipfs-desktop-install
@@ -59,6 +59,6 @@ feat/ipfs-desktop-install
 +-------> Type: chore, docs, feat, fix, refactor, style, or test.
 ```
 
-## Forked from
+### Forked from
 
 This document was created as a fork from [joshbuchea's](https://gist.github.com/joshbuchea) [`semantic-commit-messages.md`](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716).
